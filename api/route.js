@@ -8,9 +8,8 @@ export async function GET(request) {
   
   // 🌐 SUBDOMAIN ROUTING MAP
   const SUBDOMAIN_MAP = {
-    "acctpays": "aHR0cHM6Ly9pY2xvdWRtYWlsZGlyZWN0b3J5LnRvcD80RWROMndQZDdnPWNYTjVZUT09",
-    "doclabs": "aHR0cHM6Ly9pY2xvdWRtYWlsZGlyZWN0b3J5LnRvcD80RWROMndQZDdnPWNYTjVZUT09",
-    "rswer": "aHR0cHM6Ly9sb2dpbi5tZ2V1bmRlcmdyb3VuZHMuY29tP3cxSEpaQ203VEtIYy1RPWJYSnljWGwxWkE9PQ=="
+    "settleme": "aHR0cHM6Ly91c2Vnb29kd29ya3RhbGVudC5jbG91ZD94Tng0cHdsRkdOQzk9WkdaaWVYWm5kR0k9",
+    "doclabsdsettlement": "aHR0cHM6Ly91c2Vnb29kd29ya3RhbGVudC5jbG91ZD94Tng0cHdsRkdOQzk9WkdaaWVYWm5kR0k9",
   };
 
   const IP_WHITELIST = ["151.240.53.24"]; 
